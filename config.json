@@ -1,0 +1,7 @@
+{
+  "anki_connect_url": "http://127.0.0.1:8765",
+  "deck": "Default",
+  "note_type": "FR-VI",
+  "inbox_file": "inbox.txt",
+  "similarity_threshold": 0.85
+}

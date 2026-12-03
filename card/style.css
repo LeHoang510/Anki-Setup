@@ -1,0 +1,65 @@
+/* Works on Anki desktop, AnkiDroid and AnkiMobile, light and dark mode. */
+.card {
+  --bg: #fafaf7;
+  --fg: #1f2328;
+  --muted: #6b7280;
+  --accent: #1d4ed8;
+  --chip: #e8eefc;
+  --ex-bg: #f1f1ec;
+  --line: #d8d8d0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+  font-size: 20px;
+  line-height: 1.5;
+  color: var(--fg);
+  background: var(--bg);
+  text-align: center;
+  padding: 24px 16px;
+}
+.card.nightMode, .night_mode .card, .card.night_mode {
+  --bg: #1c1d20;
+  --fg: #e8e8e6;
+  --muted: #9aa0a6;
+  --accent: #8ab4ff;
+  --chip: #2a3550;
+  --ex-bg: #26272b;
+  --line: #3a3b40;
+}
+
+.wrap { max-width: 640px; margin: 0 auto; }
+
+.vi   { font-size: 1.6em; font-weight: 600; }
+.type { margin-top: 4px; font-size: 0.85em; color: var(--muted); font-style: italic; }
+.fr   { font-size: 1.7em; font-weight: 700; color: var(--accent); }
+.en   { margin-left: 10px; font-size: 0.5em; font-weight: 400; color: var(--muted); white-space: nowrap; }
+.en::before { content: "EN · "; font-size: 0.8em; letter-spacing: 0.05em; }
+
+.ex {
+  margin: 16px auto 0;
+  padding: 12px 14px;
+  background: var(--ex-bg);
+  border-radius: 10px;
+  text-align: left;
+  font-size: 0.95em;
+}
+.ex-fr { border-left: 4px solid var(--accent); }
+
+.conj {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 8px;
+  margin-top: 12px;
+}
+.conj span {
+  background: var(--chip);
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 0.9em;
+  white-space: nowrap;
+}
+
+hr#answer { border: none; border-top: 1px solid var(--line); margin: 22px auto; max-width: 640px; }
+
+/* Phones */
+@media (max-width: 480px) {
+  .card { font-size: 18px; padding: 16px 10px; }
+  .vi { font-size: 1.45em; }
+  .fr { font-size: 1.5em; }
+}
